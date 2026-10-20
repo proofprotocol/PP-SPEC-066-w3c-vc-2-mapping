@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
 | License | Apache License 2.0 |
 | Maps to | Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025 |
@@ -61,15 +61,15 @@ Exact upstream construct names, type URIs, and identifiers SHOULD be taken from 
 |---|---|---|
 | `@context` (`https://www.w3.org/ns/credentials/v2` first) | A Proof Protocol context MAY be appended to define Proof Protocol terms. | Proof Protocol terms MUST NOT redefine VC Data Model terms. |
 | `type` (`VerifiableCredential` plus additional types) | A Proof Protocol credential type for a ProofStamp™ credential or a proof verdict credential. | Types SHOULD be versioned with the Proof Protocol specification they encode. |
-| `issuer` | For a ProofStamp™ credential: Nebulonium, Inc. (dba HACKERverse®). For a proof verdict credential: the party accountable for the verdict, with the witness disclosed separately. | ProofStamp™ issuance is retained by Nebulonium, Inc. (PP-SPEC-001 Section 13, PP-SPEC-003 Section 9). A credential typed as a ProofStamp™ but issued by another party is not a ProofStamp™. |
+| `issuer` | For a ProofStamp™ credential: Craig Thomas Ellrod. For a proof verdict credential: the party accountable for the verdict, with the witness disclosed separately. | ProofStamp™ issuance is retained by Craig Thomas Ellrod (PP-SPEC-001 Section 13, PP-SPEC-003 Section 9). A credential typed as a ProofStamp™ but issued by another party is not a ProofStamp™. |
 | `credentialSubject` | The certified product or agent and version (`proofstamp.json` `product_name`, `product_version`), or the system and control under test for a verdict credential. | The subject is the product or agent, not the ProofBundle™ (PP-SPEC-003 Section 9). |
 | `validFrom` / `validUntil` | `proofstamp.json` `issued_at` / `expires_at`. | Credential validity period is not the test execution time, which is evidenced by `run.started_at` and `nist-pulse.json`. |
 | `credentialStatus` | Revocation and suspension status aligned with the ProofRegister™ record revocation status. | ProofRegister™ remains authoritative where status sources disagree. |
 | `evidence` | References to the ProofBundle™: `proof_record_id`, `proofregister_uri`, `verifier.root_hash`, and the Proof Protocol specification version. | REQUIRED by this mapping for any Proof Protocol credential. Omitting evidence references makes the credential non-conformant to this mapping. |
 | `relatedResource` (`digestSRI` or `digestMultibase`) | Integrity binding of `packet.json` and other ProofBundle™ files referenced by URL. | Digests MUST match the bytes consumed by the Proof Protocol verifier. |
 | `credentialSchema` | Schema for Proof Protocol claims, including verdict values and **INVALID**. | Schema validation is format validation, not proof validation. |
-| `termsOfUse` | MAY express ProofStamp™ mark-use conditions. | Does not grant trademark rights beyond those Nebulonium, Inc. grants separately. |
-| `proof` and securing mechanisms (Data Integrity; JOSE/COSE) | Issuer signature over the credential. | Does not replace verification of `proofstamp.json` `authorization_signature` against the HACKERverse® public key at proofstamp.io, or PP-SPEC-003 Section 6 verification. |
+| `termsOfUse` | MAY express ProofStamp™ mark-use conditions. | Does not grant trademark rights beyond those Craig Thomas Ellrod grants separately. |
+| `proof` and securing mechanisms (Data Integrity; JOSE/COSE) | Issuer signature over the credential. | Does not replace verification of `proofstamp.json` `authorization_signature` against the issuer public key at proofstamp.io, or PP-SPEC-003 Section 6 verification. |
 | Verifiable presentation, holder, and verifier roles | A vendor or agent presenting a Proof Protocol credential to a relying party, including within a PP-A2P™ ProofPresentation (PP-SPEC-007). | A verifier evaluating an efficacy claim MUST also apply Proof Protocol verification. |
 
 ## 7. Interoperability Rules
@@ -102,7 +102,7 @@ A framework mapping therefore establishes **interoperability**, not architectura
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 

@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-066: Proof of Efficacy Mapping to W3C Verifiable Credentials Data Model v2.0
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None

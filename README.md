@@ -1,7 +1,7 @@
 # PP-SPEC-066: Proof of Efficacy Mapping to W3C Verifiable Credentials Data Model v2.0
 
 **Status:** DRAFT v0.1
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®
+**Author:** Craig Thomas Ellrod
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-066-W3C-Verifiable-Credentials-Data-Model-2.0-Mapping.md`](./PP-SPEC-066-W3C-Verifiable-Credentials-Data-Model-2.0-Mapping.md)
@@ -32,4 +32,4 @@ The Proof Protocol mapping is independently authored. W3C Verifiable Credentials
 
 This specification references Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025, https://www.w3.org/TR/2025/REC-vc-data-model-2.0-20250515/. Copyright © 2025 World Wide Web Consortium. W3C® liability, trademark and permissive document license rules apply. No W3C text is reproduced.
 
-Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Nebulonium, Inc.
+Proof Protocol, ProofStamp, ProofBundle, and ProofRegister are trademarks of Craig Thomas Ellrod.
