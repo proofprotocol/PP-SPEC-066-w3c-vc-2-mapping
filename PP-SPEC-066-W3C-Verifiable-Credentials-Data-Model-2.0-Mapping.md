@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -96,7 +96,7 @@ External frameworks can identify **what to test or examine**, or how a result is
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use the W3C Verifiable Credentials Data Model v2.0, another recognized framework or standard, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -116,7 +116,7 @@ The Verifiable Credentials Data Model v2.0 is external work of the World Wide We
 
 The Recommendation states that W3C "liability, trademark and permissive document license rules apply", and the permissive document license link resolves to the W3C *Software and Document license - 2023 version* (https://www.w3.org/copyright/software-license-2023/). That license permits copying, modifying, and distributing the work provided copies include the license NOTICE, any pre-existing notices, and a statement that the work "includes material copied from or derived from" the identified W3C document. The separate W3C Document License (2023) (https://www.w3.org/copyright/document-license-2023/) applies to W3C documents published under it and prohibits publication of derivative works for use as a technical specification; this mapping derives no text from the Recommendation under either license.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted, licensed with conditions, or access-controlled, contributors MUST NOT copy upstream normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used.
 
@@ -138,4 +138,4 @@ This mapping is versioned independently of the W3C Verifiable Credentials Data M
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
