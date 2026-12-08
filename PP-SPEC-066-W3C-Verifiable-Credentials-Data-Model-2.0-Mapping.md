@@ -1,11 +1,14 @@
 # PP-SPEC-066: Proof of Efficacy Mapping to W3C Verifiable Credentials Data Model v2.0
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | Verifiable Credentials Data Model v2.0, W3C Recommendation, 15 May 2025 |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -116,7 +119,7 @@ The Verifiable Credentials Data Model v2.0 is external work of the World Wide We
 
 The Recommendation states that W3C "liability, trademark and permissive document license rules apply", and the permissive document license link resolves to the W3C *Software and Document license - 2023 version* (https://www.w3.org/copyright/software-license-2023/). That license permits copying, modifying, and distributing the work provided copies include the license NOTICE, any pre-existing notices, and a statement that the work "includes material copied from or derived from" the identified W3C document. The separate W3C Document License (2023) (https://www.w3.org/copyright/document-license-2023/) applies to W3C documents published under it and prohibits publication of derivative works for use as a technical specification; this mapping derives no text from the Recommendation under either license.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted, licensed with conditions, or access-controlled, contributors MUST NOT copy upstream normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used.
 
